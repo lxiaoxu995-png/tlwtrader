@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="港卡开户、券商开户、入金流程与实操攻略，一站式查看。">
+<meta name="theme-color" content="#0A0A0B">
+<title>港美股开户攻略</title>
+<style>
+:root{--bg:#0A0A0B;--card:#141416;--card2:#1C1C20;--gold:#D4A017;--gold-l:#F0C040;--gold-d:#8B6914;--red:#C0392B;--green:#27AE60;--t1:#E8E8E8;--t2:#999;--t3:#666;--t4:#444;--bd:#2A2A2E;--bd-g:rgba(212,160,23,0.25);--font-sans:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans CJK SC","Source Han Sans SC","Helvetica Neue",Arial,sans-serif;--font-title:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans CJK SC","Source Han Sans SC",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;--font-mono:"SFMono-Regular",Consolas,"Liberation Mono","Courier New",monospace}
+*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}body{background:var(--bg);color:var(--t1);font-family:var(--font-sans);line-height:1.75;overflow-x:hidden;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;text-rendering:optimizeLegibility}
+::-webkit-scrollbar{width:6px}::-webkit-scrollbar-track{background:var(--bg)}::-webkit-scrollbar-thumb{background:var(--gold-d);border-radius:3px}
+nav{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(10,10,11,0.92);backdrop-filter:blur(20px);border-bottom:1px solid var(--bd);padding:0 20px}
+.nav-in{max-width:1100px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;height:60px}
+.brand{font-family:var(--font-title);font-weight:900;font-size:18px;color:var(--gold);text-decoration:none;letter-spacing:2px}.brand small{color:var(--t3);font-size:11px;font-weight:400;font-family:var(--font-sans);letter-spacing:0;margin-left:6px}
+.links{display:flex;gap:4px;align-items:center}.links a{color:var(--t2);text-decoration:none;padding:7px 14px;border-radius:8px;font-size:13px;font-weight:500;transition:all .2s}.links a:hover,.links a.on{color:var(--gold);background:rgba(212,160,23,0.08)}
+.links .cta{background:linear-gradient(135deg,var(--gold),var(--gold-l));color:#000;font-weight:700;padding:7px 18px}.links .cta:hover{transform:scale(1.03);color:#000}
+.ham{display:none;background:none;border:none;color:var(--gold);font-size:22px;cursor:pointer}
+@media(max-width:768px){.ham{display:block}.links{display:none;position:absolute;top:60px;left:0;right:0;background:rgba(10,10,11,0.98);flex-direction:column;padding:12px;border-bottom:1px solid var(--bd)}.links.open{display:flex}}
+.page{display:none;min-height:100vh;padding:80px 20px 60px}.page.active{display:block}.container{max-width:900px;margin:0 auto}
+.hero{min-height:100vh;display:flex;align-items:center;justify-content:center;text-align:center;position:relative;padding:100px 20px 60px}
+.hero::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 70% 50% at 50% 30%,rgba(212,160,23,0.06),transparent 70%);pointer-events:none}
+.hero h1{font-family:var(--font-title);font-weight:900;font-size:clamp(32px,6vw,56px);line-height:1.3;margin-bottom:16px}
+.hero h1 em{font-style:normal;color:var(--gold);position:relative}.hero h1 em::after{content:'';position:absolute;bottom:-2px;left:0;right:0;height:3px;background:var(--gold);border-radius:2px;opacity:0.5}
+.hero p{color:var(--t2);font-size:clamp(14px,2vw,18px);max-width:560px;margin:0 auto 32px}
+.hero-btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 28px;border-radius:12px;text-decoration:none;font-weight:600;font-size:15px;transition:all .25s;border:none;cursor:pointer}
+.btn-gold{background:linear-gradient(135deg,var(--gold),var(--gold-l));color:#000}.btn-gold:hover{transform:translateY(-2px);box-shadow:0 8px 30px rgba(212,160,23,0.3)}
+.btn-outline{border:1px solid var(--bd-g);color:var(--gold);background:transparent}.btn-outline:hover{background:rgba(212,160,23,0.08);border-color:var(--gold)}
+.sec{margin-bottom:48px}
+.sec-title{font-family:var(--font-title);font-weight:900;font-size:clamp(22px,4vw,32px);margin-bottom:8px;color:var(--t1);position:relative;display:inline-block}
+.sec-title::after{content:'';display:block;width:40px;height:3px;background:var(--gold);border-radius:2px;margin-top:6px}.sec-sub{color:var(--t2);font-size:15px;margin-bottom:24px}
+.info-block{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:24px;margin-bottom:16px}
+.info-block h4{font-family:var(--font-title);font-size:16px;color:var(--gold);margin-bottom:10px}.info-block p,.info-block div{color:var(--t2);font-size:14px;line-height:1.8}
+.highlight{color:var(--gold-l);font-weight:600}.warn{color:var(--red);font-size:13px;margin-top:8px}
+.tabs{display:flex;gap:6px;margin-bottom:24px;flex-wrap:wrap;position:sticky;top:60px;z-index:50;background:var(--bg);padding:12px 0}
+.tab{padding:8px 18px;border-radius:10px;border:1px solid var(--bd);background:transparent;color:var(--t2);font-size:13px;font-weight:500;cursor:pointer;transition:all .2s;font-family:inherit}
+.tab.on{background:rgba(212,160,23,0.12);border-color:var(--bd-g);color:var(--gold)}.tab:hover{border-color:var(--t4)}.tab-content{display:none}.tab-content.on{display:block}
+
+/* PDF viewer */
+.pdf-viewer{background:var(--card);border:1px solid var(--bd);border-radius:16px;overflow:hidden;margin-bottom:20px}
+.pdf-header{padding:16px 20px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--bd)}
+.pdf-header h3{font-family:var(--font-title);font-size:16px;color:var(--gold);display:flex;align-items:center;gap:8px}
+.pdf-header .pdf-actions{display:flex;gap:8px}
+.pdf-header .pdf-actions a{font-size:12px;padding:6px 14px}
+.pdf-embed{width:100%;height:600px;border:none;background:#1a1a1a}
+@media(max-width:600px){.pdf-embed{height:400px}}
+
+/* Image gallery */
+.img-gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:16px 0}
+.img-thumb{border-radius:12px;overflow:hidden;border:1px solid var(--bd);cursor:pointer;transition:all .3s;aspect-ratio:auto}
+.img-thumb:hover{border-color:var(--bd-g);transform:scale(1.02)}
+.img-thumb img{width:100%;height:auto;object-fit:contain;display:block;background:#111}
+
+/* Lightbox */
+.lightbox{display:none;position:fixed;inset:0;z-index:200;background:rgba(0,0,0,0.92);align-items:center;justify-content:center;padding:20px;cursor:zoom-out}
+.lightbox.open{display:flex}
+.lightbox img{max-width:100%;max-height:90vh;border-radius:8px;box-shadow:0 0 60px rgba(0,0,0,0.5)}
+.lightbox-close{position:fixed;top:16px;right:20px;background:none;border:none;color:white;font-size:32px;cursor:pointer;z-index:201}
+
+/* Other reused styles */
+.flow-section{background:var(--card);border:1px solid var(--bd);border-radius:16px;padding:28px;margin-bottom:20px}
+.flow-section h3{font-family:var(--font-title);font-size:18px;color:var(--gold);margin-bottom:16px;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.badge{background:var(--gold);color:#000;font-size:11px;padding:3px 10px;border-radius:6px;font-family:var(--font-sans);font-weight:700}
+.flow-grid{display:grid;gap:10px}
+.flow-step{padding:14px 18px;background:var(--card2);border-radius:10px;font-size:14px;color:var(--t2);line-height:1.7}.flow-step strong{color:var(--t1);font-weight:600}.tip{color:var(--gold);font-size:13px}
+.branch-list{display:grid;gap:12px}.branch{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:18px 20px;display:flex;align-items:center;gap:16px;transition:all .2s;flex-wrap:wrap}.branch:hover{border-color:var(--bd-g)}
+.branch-tag{background:var(--gold);color:#000;font-size:11px;font-weight:700;padding:4px 10px;border-radius:6px;white-space:nowrap;font-family:var(--font-mono)}.branch-name{font-weight:600;font-size:15px}.branch-note{color:var(--t2);font-size:13px;margin-left:auto}
+@media(max-width:600px){.branch-note{margin-left:0;width:100%}}
+.broker{background:var(--card);border:1px solid var(--bd);border-radius:16px;padding:28px;margin-bottom:20px;position:relative;overflow:hidden}
+.broker::after{content:'';position:absolute;top:0;right:0;width:120px;height:120px;background:radial-gradient(circle,rgba(212,160,23,0.06),transparent);pointer-events:none}
+.broker h3{font-family:var(--font-title);font-size:20px;margin-bottom:6px}
+.broker .code{display:inline-block;background:rgba(212,160,23,0.12);border:1px solid var(--bd-g);color:var(--gold-l);font-family:var(--font-mono),monospace;font-size:18px;font-weight:600;padding:6px 16px;border-radius:8px;margin:10px 0;letter-spacing:2px;cursor:pointer;transition:all .2s}
+.broker .code:hover{background:rgba(212,160,23,0.2)}.broker p{color:var(--t2);font-size:14px}
+.link-row{margin-top:14px;display:flex;gap:10px;flex-wrap:wrap}
+.social-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin:24px 0}
+.social-card{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:20px;text-align:center;transition:all .3s}.social-card:hover{border-color:var(--bd-g);transform:translateY(-2px)}
+.social-card .platform{color:var(--gold);font-weight:700;font-size:15px;margin-bottom:4px}.social-card .name{font-size:16px;font-weight:600;margin-bottom:4px}.social-card .desc{color:var(--t3);font-size:12px}
+.contact-box{background:var(--card);border:1px solid var(--bd-g);border-radius:16px;padding:32px;text-align:center;margin:32px 0}
+.contact-box h3{font-family:var(--font-title);font-size:22px;margin-bottom:10px}.contact-box .wx{font-family:var(--font-mono),monospace;font-size:20px;color:var(--gold-l);font-weight:600;margin:10px 0;letter-spacing:1px}
+
+.wx-grid{display:grid;grid-template-columns:repeat(2,minmax(220px,1fr));gap:18px;max-width:760px;margin:18px auto 0}
+.wx-card{background:rgba(255,255,255,0.02);border:1px solid var(--bd);border-radius:14px;padding:16px}
+.wx-card img{width:100%;max-width:260px;border-radius:12px;display:block;margin:0 auto;cursor:pointer;background:#fff}
+.wx-card .wx{margin-top:12px}
+.wx-note{margin-top:10px;color:var(--t3);font-size:13px}
+@media(max-width:768px){.wx-grid{grid-template-columns:1fr}}
+
+.fee-table{width:100%;border-collapse:separate;border-spacing:0;margin:16px 0}.fee-table th{background:var(--card2);color:var(--gold);font-size:13px;font-weight:600;padding:10px 14px;text-align:left;border-bottom:1px solid var(--bd)}
+.fee-table td{padding:10px 14px;font-size:14px;color:var(--t2);border-bottom:1px solid rgba(42,42,46,0.5)}.fee-table tr:hover td{background:rgba(212,160,23,0.03)}
+.fee-table th:first-child{border-radius:10px 0 0 0}.fee-table th:last-child{border-radius:0 10px 0 0}
+footer{background:var(--card);border-top:1px solid var(--bd);padding:32px 20px;text-align:center;color:var(--t3);font-size:12px}footer a{color:var(--gold-d);text-decoration:none}footer a:hover{color:var(--gold)}
+@keyframes fadeUp{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}.fade-up{animation:fadeUp .6s ease both}.delay-1{animation-delay:.1s}.delay-2{animation-delay:.2s}
+</style>
+</head>
+<body>
+
+<!-- LIGHTBOX -->
+<div class="lightbox" id="lightbox" onclick="closeLB()">
+<button class="lightbox-close" onclick="closeLB()">✕</button>
+<img loading="lazy" decoding="async" id="lb-img" src="" alt="">
+</div>
+
+<!-- NAV -->
+<nav><div class="nav-in">
+<a href="#home" class="brand" onclick="go('home')">铜锣湾交艺猿<small>HK/US STOCKS</small></a>
+<button class="ham" onclick="document.querySelector('.links').classList.toggle('open')">☰</button>
+<div class="links">
+<a href="#home" onclick="go('home')" class="on" id="ln-home">首页</a>
+<a href="#hkcard" onclick="go('hkcard')" id="ln-hkcard">港卡攻略</a>
+<a href="#broker" onclick="go('broker')" id="ln-broker">证券开户</a>
+<a href="#contact" onclick="go('contact')" class="cta" id="ln-contact">加微信</a>
+</div></div></nav>
+
+<!-- ==================== HOME ==================== -->
+<div class="page active" id="p-home">
+<div class="hero"><div>
+<h1 class="fade-up">港美股开户<br><em>一站式攻略中心</em></h1>
+<p class="fade-up delay-1">全职交易员，低位看逻辑，高位看K线。港卡、券商开户全栈攻略，先看攻略，有需要可以加微信。</p>
+<div class="hero-btns fade-up delay-2">
+<a href="#hkcard" onclick="go('hkcard')" class="btn btn-gold">📋 港卡攻略</a>
+<a href="#broker" onclick="go('broker')" class="btn btn-outline">📈 证券开户</a>
+</div></div></div>
+
+<div class="container">
+<div class="sec">
+<h2 class="sec-title">关于我</h2>
+<p class="sec-sub">平时主要做交易和研究，也会把开户、入金、常见问题整理成能直接照着走的流程。</p>
+<div class="info-block"><h4>这里有什么</h4><div>
+<p>全职交易员，低位看逻辑，高位看K线。港卡、券商开户全栈攻略都整理在站里，先看流程，能自己搞定的就先自己搞定。</p>
+<p style="margin-top:8px">站里放的是我平时实际会反复回答的东西：开户流程、下载入口、常见问题、线下面签怎么答、哪些地方容易卡住。</p>
+<p style="margin-top:8px">攻略自取，咨询免费。通过我的渠道去做申请，会进一个专属社群，平时会分享一些机会，海外和海内市场都会聊。先把流程看明白，有具体问题再来问，会更高效。</p>
+</div></div></div>
+
+<div class="sec">
+<h2 class="sec-title">交易干货平台</h2>
+<p class="sec-sub">以下平台可以看到我的交易分析和实操内容</p>
+<div class="social-grid">
+<div class="social-card">
+<div class="platform">微信公众号</div><div class="name">铜锣湾交易鱼</div><div class="desc">低位看逻辑，高位看K线。你的逻辑分析助手</div>
+<div style="margin-top:10px"><img loading="lazy" decoding="async" src="assets/img/wechat_gzh.png" style="width:100%;border-radius:8px;cursor:pointer" onclick="openLB(this.src)"></div>
+</div>
+<div class="social-card">
+<div class="platform">富途牛牛圈</div><div class="name">铜锣湾交艺猿</div><div class="desc">1100+ 粉丝 · 交易实操分享</div>
+<div style="margin-top:10px"><img loading="lazy" decoding="async" src="assets/img/futu_niuniu.png" style="width:100%;border-radius:8px;cursor:pointer" onclick="openLB(this.src)"></div>
+</div>
+
+</div></div>
+
+<div class="contact-box"><h3>添加微信咨询</h3>
+<div class="wx-grid">
+<div class="wx-card">
+<img loading="lazy" decoding="async" src="assets/img/wechat_qr_nmtresource.png" alt="NMTresouce 微信二维码" onclick="openLB(this.src)">
+<div class="wx">NMTresouce</div>
+<p>北美蚂蚁人，扫码直接加</p>
+</div>
+<div class="wx-card">
+<img loading="lazy" decoding="async" src="assets/img/wechat_qr_tlwtrader.png" alt="tlwtrader 微信二维码" onclick="openLB(this.src)">
+<div class="wx">tlwtrader</div>
+<p>铜锣湾交艺猿，扫码直接加</p>
+</div>
+</div>
+<p class="wx-note">两个微信都可以，不分主次，随便加一个就行。</p>
+<p style="margin-top:10px;color:var(--t3);font-size:13px">咨询不收费 · 攻略先自取 · 有需要再加</p></div>
+</div></div>
+
+<!-- ==================== 港卡攻略 ==================== -->
+<div class="page" id="p-hkcard">
+<div class="container" style="padding-top:20px">
+<h2 class="sec-title" style="margin-bottom:4px">港卡开户全攻略</h2>
+<p class="sec-sub">线上线下都能开，不一定非要去网点。银行不用挑，哪个能开就用哪个，现在跨行转账也不收费。</p>
+
+<div class="tabs">
+<button class="tab on" onclick="switchTab(this,'hk-prep')">开户前准备</button>
+<button class="tab" onclick="switchTab(this,'hk-online')">线上开户教程</button>
+<button class="tab" onclick="switchTab(this,'hk-offline')">线下开户</button>
+<button class="tab" onclick="switchTab(this,'hk-branch')">推荐网点</button>
+<button class="tab" onclick="switchTab(this,'hk-fee')">跨行费用</button>
+</div>
+
+<!-- ===== 准备 ===== -->
+<div class="tab-content on" id="hk-prep">
+
+<div class="info-block" style="border-color:var(--bd-g);margin-bottom:24px">
+<h4>💡 开港卡的核心思路</h4>
+<p>现在不一定非要去网点开，线上开户到了香港随时随地都可以。银行不用挑，哪个能开用哪个，没必要非要开一个中银香港或者汇丰。现在有很多银行能开，玩一个概率游戏，能开了就开了，反正有一个能用就行。跨行支付也不收费，转回来有一点手续费也就几十块。</p>
+<p style="margin-top:8px">如果打算线上开户 → 直接看下面"线上开户教程"</p>
+<p>如果打算去线下 → 务必准备好资料，不要白跑一趟</p>
+</div>
+
+<!-- PDF: 准备攻略 -->
+<div class="pdf-viewer">
+<div class="pdf-header">
+<h3>📄 开户前完整准备攻略（含地址证明获取教程）</h3>
+<div class="pdf-actions">
+<a href="assets/pdf/prepare.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-outline" style="font-size:12px;padding:6px 14px">新窗口打开</a>
+<a href="assets/pdf/prepare.pdf" download class="btn btn-gold" style="font-size:12px;padding:6px 14px">下载PDF</a>
+</div>
+</div>
+<iframe src="assets/pdf/prepare.pdf" class="pdf-embed" loading="lazy"></iframe>
+</div>
+
+<!-- 图片：苹果换区 -->
+<div class="info-block">
+<h4>🍎 苹果手机换区教程（下载港区APP必看）</h4>
+<p style="margin-bottom:12px">没有外区Apple ID的先去下支付宝香港（AlipayHK），注册进去之后就不用操作了。换区方法看下图：</p>
+<div class="img-gallery">
+<div class="img-thumb" onclick="openLB('assets/img/apple_id.png')"><img loading="lazy" decoding="async" src="assets/img/apple_id.png" alt="苹果换区教程"></div>
+</div>
+</div>
+
+<div class="info-block" style="border-color:var(--red)"><h4 style="color:var(--red)">⚠️ 出发前千万别忘</h4>
+<p style="color:var(--t1);font-size:15px;font-weight:600">记得去香港前先把内地银行的转账额度提高！</p></div>
+</div>
+
+<!-- ===== 线上开户 ===== -->
+<div class="tab-content" id="hk-online">
+
+<div class="info-block" style="border-color:var(--bd-g);margin-bottom:24px"><h4>💡 线上开户策略</h4>
+<p>1. 汇丰建议先线上，不行再线下</p>
+<p>2. 中银建议先线下，被拒绝就线上</p>
+<p>3. 不要吊死在这两家上面，虚拟银行找个地方歇脚的时候顺手点一下：众安 ZA Bank、汇立 WeLab、天星</p>
+</div>
+
+<!-- PDF: 汇丰 -->
+<div class="pdf-viewer">
+<div class="pdf-header">
+<h3>🏦 汇丰银行 HSBC 线上开户全流程 <span class="badge">线上</span></h3>
+<div class="pdf-actions">
+<a href="assets/pdf/hsbc.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-outline" style="font-size:12px;padding:6px 14px">新窗口打开</a>
+<a href="assets/pdf/hsbc.pdf" download class="btn btn-gold" style="font-size:12px;padding:6px 14px">下载PDF</a>
+</div>
+</div>
+<iframe src="assets/pdf/hsbc.pdf" class="pdf-embed" loading="lazy"></iframe>
+</div>
+<div class="info-block" style="margin-top:-10px;margin-bottom:24px">
+<p>安卓用户下载 HSBC HK → <a href="https://www.hsbc.com.hk/zh-cn/ways-to-bank/mobile-apps/banking/#how-to-install" target="_blank" rel="noopener noreferrer" style="color:var(--gold)">点击下载安装包</a></p>
+<p>申请资格：18-64岁，持有效期不少于3个月的往来港澳通行证或护照，提交申请时必须身在香港。</p>
+</div>
+
+<!-- PDF: 中银 -->
+<div class="pdf-viewer">
+<div class="pdf-header">
+<h3>🏦 中银香港 BOCHK 线上开户全流程 <span class="badge">线上</span></h3>
+<div class="pdf-actions">
+<a href="assets/pdf/bochk.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-outline" style="font-size:12px;padding:6px 14px">新窗口打开</a>
+<a href="assets/pdf/bochk.pdf" download class="btn btn-gold" style="font-size:12px;padding:6px 14px">下载PDF</a>
+</div>
+</div>
+<iframe src="assets/pdf/bochk.pdf" class="pdf-embed" loading="lazy"></iframe>
+</div>
+<div class="info-block" style="margin-top:-10px;margin-bottom:24px">
+<p>安卓用户下载 BOCHK → <a href="https://www.bochk.com/sc/more/ebanking/apps.html" target="_blank" rel="noopener noreferrer" style="color:var(--gold)">点击下载安装包</a></p>
+<p>需定位在香港才可申请。若显示不在香港请关机重启并打开软件后台定位。</p>
+</div>
+
+<!-- 虚拟银行 -->
+<div class="flow-section">
+<h3>🏦 虚拟银行 <span class="badge">线上秒开</span></h3>
+<p style="color:var(--t2);font-size:14px;margin-bottom:16px">找个地方歇脚顺手开一下，流程都很简单</p>
+
+<!-- ZA Bank PDF -->
+<div class="pdf-viewer" style="margin-bottom:16px">
+<div class="pdf-header">
+<h3 style="font-size:15px">众安银行 ZA Bank 开户流程</h3>
+<div class="pdf-actions">
+<a href="assets/pdf/za_bank.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-outline" style="font-size:12px;padding:6px 14px">新窗口打开</a>
+<a href="assets/pdf/za_bank.pdf" download class="btn btn-gold" style="font-size:12px;padding:6px 14px">下载PDF</a>
+</div>
+</div>
+<iframe src="assets/pdf/za_bank.pdf" class="pdf-embed" style="height:500px" loading="lazy"></iframe>
+</div>
+
+<!-- ZA Bank QR -->
+<div class="info-block">
+<h4>众安银行 ZA Bank 下载</h4>
+<div class="img-gallery" style="max-width:300px">
+<div class="img-thumb" onclick="openLB('assets/img/za_bank_qr.png')"><img loading="lazy" decoding="async" src="assets/img/za_bank_qr.png" alt="ZA Bank二维码"></div>
+</div>
+</div>
+
+<!-- 蚂蚁银行 -->
+<div class="info-block">
+<h4>蚂蚁银行（澳门）开户指引</h4>
+<p>需在澳门境内操作。准备：身份证 + 港澳通行证 + 电子邮箱 + 漫游手机。需年满18岁。</p>
+<p style="margin-top:6px"><span class="tip">邀请码：LPEDFREL（入金证券拎 2 股阿里港股，再享半年佣金优惠）</span></p>
+<div class="img-gallery" style="margin-top:12px">
+<div class="img-thumb" onclick="openLB('assets/img/ant_bank_bonus.png')"><img loading="lazy" decoding="async" src="assets/img/ant_bank_bonus.png" alt="蚂蚁银行福利"></div>
+<div class="img-thumb" onclick="openLB('assets/img/ant_bank_intro.png')"><img loading="lazy" decoding="async" src="assets/img/ant_bank_intro.png" alt="蚂蚁银行介绍"></div>
+<div class="img-thumb" onclick="openLB('assets/img/ant_bank_flow.png')"><img loading="lazy" decoding="async" src="assets/img/ant_bank_flow.png" alt="蚂蚁银行流程"></div>
+</div>
+</div>
+
+<div class="info-block">
+<h4>汇立银行 WeLab / 天星银行</h4>
+<p>流程类似，APP内操作即可。歇脚的时候顺手开一下。</p>
+</div>
+</div>
+</div>
+
+<!-- ===== 线下 ===== -->
+<div class="tab-content" id="hk-offline">
+<div class="sec">
+<p class="sec-sub">如果打算去线下，核心就两件事：资料带齐，回答自然。别把事情说得太复杂，也别刻意说得太小。</p>
+<div class="info-block" style="border-color:var(--bd-g)"><h4>🗣 线下常见问题怎么答</h4>
+<p>银行一般会问你来开户是做什么的，<span class="highlight">如实回答</span>就可以。正常说投资港股、美股，或者做资产配置都行。</p>
+<p style="margin-top:8px">问你打算投多少钱，<span class="highlight">如实说</span>就可以，不用夸张，也不用故意说太少。</p>
+<p style="margin-top:8px">问你的工作是什么，<span class="highlight">如实回答</span>就行，保持自然。</p>
+<p style="margin-top:8px">问你准备买什么标的，提前随便准备 <span class="highlight">2 个常见标的</span> 就行，比如腾讯、阿里、小米这类，说得出来就够了。</p>
+<p style="margin-top:10px">另外记得提前把对应银行的 <span class="highlight">APP 下载好</span>，现场会省很多时间。</p></div>
+<div class="info-block"><h4>⏰ 线下排队和预约</h4>
+<p>如果去线下，一个网点一天通常也就放 <span class="highlight">10 到 15 个号</span> 左右。没有约上就尽量早点去排队，别卡着中午再到。</p>
+<p style="margin-top:8px">如果需要预约，一般在银行的 <span class="highlight">微信公众号</span> 里约。常见放号时间是 <span class="highlight">早上 6 点</span>、<span class="highlight">中午 11 点</span>、<span class="highlight">凌晨 12 点</span>，这些时间点可以多盯一下。</p>
+<p style="margin-top:8px">线下需要带齐：港澳通行证、内地身份证、过关小白条、居住证明、少量港币现金。有投资证明也建议一起带上。</p></div>
+<div class="info-block"><h4>💡 线下策略</h4>
+<p>我们不保证百分之百能开成，但现在能开的银行不止一家，思路就是玩概率游戏，先拿到一个能用的账户最重要。</p>
+<p style="margin-top:8px">选冷门分行成功率通常更高。尽量避开市中心和交通枢纽，热门分行早上没开门就已经很多人排队。</p></div>
+</div></div>
+
+<!-- ===== 推荐网点 ===== -->
+<div class="tab-content" id="hk-branch">
+<div class="sec">
+<h3 style="font-family:var(--font-title);font-size:20px;margin-bottom:6px">好开的中银香港网点</h3>
+<p class="sec-sub">以下网点人少、好下卡、问的少，成功率较高</p>
+<div class="branch-list">
+<div class="branch"><span class="branch-tag">屯门</span><span class="branch-name">屯门中银香港</span><span class="branch-note">偏远，人流量小</span></div>
+<div class="branch"><span class="branch-tag">上水</span><span class="branch-name">上水采源广场中银香港</span><span class="branch-note">靠近口岸，方便</span></div>
+<div class="branch"><span class="branch-tag">西九龙</span><span class="branch-name">佐敦中银香港</span><span class="branch-note">高铁站附近</span></div>
+<div class="branch"><span class="branch-tag">中环</span><span class="branch-name">中环云咸街中银香港</span><span class="branch-note">市区但人不多</span></div>
+<div class="branch"><span class="branch-tag">中环</span><span class="branch-name">中环总行</span><span class="branch-note">总行资源多</span></div>
+<div class="branch"><span class="branch-tag">观塘</span><span class="branch-name">观塘分行</span><span class="branch-note">汇丰中银在一条街上，人少好下卡</span></div>
+</div>
+<div class="info-block" style="margin-top:20px"><h4>⚠️ 热门分行要避开</h4>
+<p>市中心、交通枢纽（如西九龙站、机场附近）的分行人流量大，没有预约容易被拒。</p></div>
+<div class="info-block"><h4>🏦 银行预约</h4>
+<p>银行预约是收费服务。有需要可以加微信聊：<span class="highlight">NMTresouce</span> / <span class="highlight">tlwtrader</span></p></div>
+</div></div>
+
+<!-- ===== 费用 ===== -->
+<div class="tab-content" id="hk-fee">
+<div class="sec">
+<h3 style="font-family:var(--font-title);font-size:20px;margin-bottom:6px">跨行转账费用</h3>
+<p class="sec-sub">现在港卡之间跨行支付不收费，转回内地有少量手续费，也不贵</p>
+<table class="fee-table"><thead><tr><th>银行</th><th>跨行转出（港内）</th><th>汇款回内地</th></tr></thead>
+<tbody>
+<tr><td>汇丰银行</td><td style="color:var(--green)">免费</td><td>约 60 港币/笔</td></tr>
+<tr><td>中银香港</td><td style="color:var(--green)">免费</td><td>约 50 港币/笔</td></tr>
+<tr><td>天星银行</td><td style="color:var(--green)">免费</td><td>约 30 港币/笔</td></tr>
+<tr><td>其他银行</td><td style="color:var(--green)">免费</td><td>几十港币/笔</td></tr>
+</tbody></table>
+<p style="color:var(--t3);font-size:13px;margin-top:10px">反正也不是很贵。钱转出去都是用跨行支付，不收费。</p>
+</div></div>
+
+</div></div>
+
+<!-- ==================== 证券开户 ==================== -->
+<div class="page" id="p-broker">
+<div class="container" style="padding-top:20px">
+<h2 class="sec-title">证券开户</h2>
+<p class="sec-sub">港美股、期权、美债相关开户链接和流程都整理在这里，先看攻略，有需要再加微信。</p>
+
+<div class="broker"><h3>复星富星证券</h3><p>港美股、期权、美债免佣</p>
+<div class="code" onclick="copyCode('R2KZXC',this)" title="点击复制">邀请码：R2KZXC</div>
+<p style="font-size:13px;color:var(--t3);margin-top:2px">👆 点击复制邀请码</p>
+<div class="link-row">
+<a href="https://h5.fotechwealth.com/pages/startAccount.html?channel=030005&aeCode=B2&invitationCode=R2KZXC&langType=zhCn" target="_blank" rel="noopener noreferrer" class="btn btn-gold" style="font-size:13px;padding:8px 18px">开户链接</a>
+<a href="https://h5.fotechwealth.com/xcz-internet-technology/mobileTips.html" target="_blank" rel="noopener noreferrer" class="btn btn-outline" style="font-size:13px;padding:8px 18px">安卓下载</a>
+</div>
+<div style="margin-top:18px">
+<p style="font-size:14px;color:var(--t2)">开户步骤：打开链接 → 填写注册信息 → 邀请码填 R2KZXC → 选账户类型（综合也可以融资）→ 银行卡写国内任何一张都OK → 税务编号就是身份证号 → 默认全球 → 签署协议 → 完成</p>
+</div>
+<!-- 富途开户流程图 -->
+<div style="margin-top:16px">
+<p style="font-size:13px;color:var(--t3);margin-bottom:8px">开户流程截图（点击放大）：</p>
+<div class="img-gallery" style="max-width:360px">
+<div class="img-thumb" onclick="openLB('assets/img/futu_flow.png')"><img loading="lazy" decoding="async" src="assets/img/futu_flow.png" alt="复星开户流程"></div>
+</div>
+</div>
+</div>
+
+<div class="broker"><h3>凯敏证券</h3><p>港美股券商</p>
+<div class="code" onclick="copyCode('4A9BY',this)" title="点击复制">邀请码：4A9BY</div>
+<p style="font-size:13px;color:var(--t3);margin-top:2px">👆 点击复制邀请码</p>
+<div class="link-row">
+<a href="https://hmsca.iqdii.com/view/accountopening/hms/#/?lang=chs&channel=30&custno=&openaccttype=0&typeno=&currentClient=0&InvitationCode=4A9BY&org=hms" target="_blank" rel="noopener noreferrer" class="btn btn-gold" style="font-size:13px;padding:8px 18px">开户链接</a>
+<a href="https://config.iqdii.com/download_dir/android/HMS/HMS_TradeGo_Release_202602061447_MarketReleaseJiagu_1.0.0.apk" target="_blank" rel="noopener noreferrer" class="btn btn-outline" style="font-size:13px;padding:8px 18px">安卓APK下载</a>
+</div>
+<div style="margin-top:18px">
+<p style="font-size:14px;color:var(--t2)">开户步骤：填写手机号验证码 → 选择身份类型 → 选融资账户/勾选美股及网上交易服务 → 上传身份证 → 填电子邮箱和开户地址 → 按实际情况填写就业、财务和投资经验 → 见证方式选第一个 → 填内地银行卡号 → 录 3 到 4 秒视频 → 在线签名等待审核。</p>
+</div>
+<div class="info-block" style="margin-top:16px;margin-bottom:16px">
+<h4>📌 凯敏开户补充</h4>
+<p>开户地址建议按实际填写，香港银行卡位可以先填一张常用的内地银行卡，后面按流程继续走就行。</p>
+<p style="margin-top:8px">风险披露和财务信息按真实情况填写即可，不懂的不要乱勾，保持自然。</p>
+</div>
+<div class="pdf-viewer" style="margin-top:16px">
+<div class="pdf-header">
+<h3 style="font-size:15px">凯敏证券开户流程</h3>
+<div class="pdf-actions">
+<a href="assets/pdf/kaimin.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-outline" style="font-size:12px;padding:6px 14px">新窗口打开</a>
+<a href="assets/pdf/kaimin.pdf" download class="btn btn-gold" style="font-size:12px;padding:6px 14px">下载PDF</a>
+</div>
+</div>
+<iframe src="assets/pdf/kaimin.pdf" class="pdf-embed" style="height:520px" loading="lazy"></iframe>
+</div></div>
+
+<div class="broker"><h3>蚂蚁银行（澳门）</h3><p>访澳内地居民开户，需在澳门境内操作</p>
+<div class="code" onclick="copyCode('LPEDFREL',this)" title="点击复制">邀请码：LPEDFREL</div>
+<p style="font-size:13px;color:var(--t3);margin-top:2px">👆 点击复制邀请码</p>
+<p style="margin-top:10px">开户福利：拎2股阿里港股 + 半年佣金优惠，最高再得新款手机</p>
+<p style="margin-top:6px;color:var(--t2);font-size:14px">准备：居民身份证 + 港澳通行证 + 电子邮箱 + 漫游手机。需年满18岁。</p>
+<div class="link-row"><a href="https://m.antbank.mo/s/KpaYE" target="_blank" rel="noopener noreferrer" class="btn btn-gold" style="font-size:13px;padding:8px 18px">邀请链接</a></div><div style="margin-top:16px"><div class="img-gallery" style="grid-template-columns:repeat(auto-fit,minmax(220px,1fr))"><div class="img-thumb" onclick="openLB('assets/img/ant_bank_bonus.png')"><img loading="lazy" decoding="async" src="assets/img/ant_bank_bonus.png" alt="蚂蚁银行福利"></div><div class="img-thumb" onclick="openLB('assets/img/ant_bank_intro.png')"><img loading="lazy" decoding="async" src="assets/img/ant_bank_intro.png" alt="蚂蚁银行开户提示"></div></div></div></div>
+
+<div class="broker"><h3>中信证券（国内A股）</h3><p>万一不免五</p>
+<p style="margin-top:8px;color:var(--t2);font-size:14px">有需要开通的加微信聊：<span style="color:var(--gold-l);font-weight:600">NMTresouce</span> / <span style="color:var(--gold-l);font-weight:600">tlwtrader</span></p></div>
+</div></div>
+
+<!-- ==================== 联系方式 ==================== -->
+<div class="page" id="p-contact">
+<div class="container" style="padding-top:20px">
+<h2 class="sec-title">联系方式</h2>
+<p class="sec-sub">攻略先看站内，需要补细节再加微信</p>
+<div class="contact-box" style="margin-top:16px">
+<h3>微信二维码</h3>
+<div class="wx-grid">
+<div class="wx-card">
+<img loading="lazy" decoding="async" src="assets/img/wechat_qr_nmtresource.png" alt="NMTresouce 微信二维码" onclick="openLB(this.src)">
+<div class="wx">NMTresouce</div>
+<p>北美蚂蚁人，扫码直接加</p>
+</div>
+<div class="wx-card">
+<img loading="lazy" decoding="async" src="assets/img/wechat_qr_tlwtrader.png" alt="tlwtrader 微信二维码" onclick="openLB(this.src)">
+<div class="wx">tlwtrader</div>
+<p>铜锣湾交艺猿，扫码直接加</p>
+</div>
+</div>
+<p class="wx-note">两个微信都可以，不分主次，随便加一个就行。</p>
+<p style="margin-top:16px;color:var(--t3);font-size:13px">港卡咨询免费 · 陪同/预约银行位置收费 · 券商开户进专属群聊</p>
+</div>
+
+<div class="sec" style="margin-top:32px"><h3 style="font-family:var(--font-title);font-size:20px;margin-bottom:16px">我的平台</h3>
+<div class="social-grid">
+<div class="social-card">
+<div class="platform">微信公众号</div><div class="name">铜锣湾交易鱼</div><div class="desc">低位看逻辑，高位看K线</div>
+<div style="margin-top:10px"><img loading="lazy" decoding="async" src="assets/img/wechat_gzh.png" style="width:100%;border-radius:8px;cursor:pointer" onclick="openLB(this.src)"></div>
+</div>
+<div class="social-card">
+<div class="platform">富途牛牛圈</div><div class="name">铜锣湾交艺猿</div><div class="desc">ID: 34745927 · 1100+粉丝</div>
+<div style="margin-top:10px"><img loading="lazy" decoding="async" src="assets/img/futu_niuniu.png" style="width:100%;border-radius:8px;cursor:pointer" onclick="openLB(this.src)"></div>
+</div>
+
+</div></div>
+
+<div class="info-block" style="margin-top:24px"><h4>安卓用户下载入口</h4>
+<p>汇丰HSBC HK → <a href="https://www.hsbc.com.hk/zh-cn/ways-to-bank/mobile-apps/banking/#how-to-install" target="_blank" rel="noopener noreferrer" style="color:var(--gold)">点击下载</a></p>
+<p>中银香港BOCHK → <a href="https://www.bochk.com/sc/more/ebanking/apps.html" target="_blank" rel="noopener noreferrer" style="color:var(--gold)">点击下载</a></p></div>
+</div></div>
+
+<!-- FOOTER -->
+<footer><p>铜锣湾交艺猿 © 2026 · 低位看逻辑，高位看K线</p><p style="margin-top:4px">本站攻略仅供参考，请以各银行/券商官方信息为准</p></footer>
+
+<script>
+function go(page){document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));document.getElementById('p-'+page).classList.add('active');document.querySelectorAll('.links a').forEach(a=>a.classList.remove('on'));const ln=document.getElementById('ln-'+page);if(ln)ln.classList.add('on');document.querySelector('.links').classList.remove('open');window.scrollTo(0,0);history.pushState(null,null,'#'+page)}
+function switchTab(btn,id){const parent=btn.closest('.page');parent.querySelectorAll('.tab').forEach(t=>t.classList.remove('on'));parent.querySelectorAll('.tab-content').forEach(t=>t.classList.remove('on'));btn.classList.add('on');document.getElementById(id).classList.add('on')}
+function copyCode(code,el){navigator.clipboard.writeText(code).then(()=>{const o=el.textContent;el.textContent='✓ 已复制 '+code;el.style.background='rgba(39,174,96,0.2)';el.style.borderColor='rgba(39,174,96,0.4)';el.style.color='#27AE60';setTimeout(()=>{el.textContent=o;el.style.background='';el.style.borderColor='';el.style.color=''},1500)})}
+function openLB(src){document.getElementById('lb-img').src=src;document.getElementById('lightbox').classList.add('open');document.body.style.overflow='hidden'}
+function closeLB(){document.getElementById('lightbox').classList.remove('open');document.body.style.overflow=''}
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeLB()});
+window.addEventListener('load',()=>{const h=location.hash.replace('#','');if(h&&document.getElementById('p-'+h))go(h)});
+window.addEventListener('hashchange',()=>{const h=location.hash.replace('#','');if(h&&document.getElementById('p-'+h))go(h)});
+</script>
+</body>
+</html>
